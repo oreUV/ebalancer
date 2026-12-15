@@ -1,0 +1,13 @@
+Name,Unit,Expression,Value,Comments,Favorite
+deckW,mm,60,60 mm,Both plates,false
+plateT,mm,5,5 mm,Plate thickness,false
+railT,mm,5,5 mm,Side thickness,false
+boreD,mm,17.4,17.4 mm,Ultrasonic opening,false
+canPitch,mm,26,26 mm,Sensor spacing,false
+clearD,mm,3.4,3.4 mm,M3 clearance,false
+pilotD,mm,2.5,2.5 mm,M3 tap pilot,false
+motorD,mm,26,26 mm,Encoder housing,false
+radGap,mm,0.35,0.35 mm,One side radial gap,false
+pcbDX,mm,126,126 mm,Board hole pitch X,false
+pcbDY,mm,48,48 mm,Board hole pitch Y,false
+strapW,mm,11,11 mm,Strap slot length,false

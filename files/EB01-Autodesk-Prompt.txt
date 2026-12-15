@@ -1,0 +1,11 @@
+I am completely new to CAD and use Autodesk Fusion on Windows. Teach me to build my e-Yantra Echo Balancer robot bike from a blank metric Hybrid Design. I want to model it myself and learn how to change dimensions later. Keep my existing tabs untouched.
+
+Act as my tutor. Give me one action at a time. Name the toolbar tab, menu and command. Tell me exactly what to select and enter, describe what should appear, then wait for me to confirm or share a screenshot. Explain mistakes before moving on. If you cannot see my screen, ask what I see. Do not modify my design unless I ask.
+
+My finished robot must fit strictly inside 250 × 100 × 230 mm and weigh under 1,500 g. Only the rear 65 mm drive wheel and front 58 mm omni wheel may touch the floor. Include the BO motor, encoder motor, coupling, 3S battery, PCB with Arduino Nano, GY-87 IMU, switch and three HC-SR04 sensors facing front, left and right. Keep sensor centres 40–90 mm above the floor with clear views. Leave access to USB and the switch.
+
+Use the EB-01 R1 course dimensions I supply. Ask for the relevant lesson when you need it. Treat unmeasured kit dimensions as provisional. Keep X toward the nose, Y across the bike and Z up. Use one shared origin and separate internal components for the battery deck, electronics bridge, two side rails, nose, BO motor cradle and two encoder motor saddles.
+
+Teach me named parameters, fully constrained sketches, extrusions, fillets, holes, rigid assembly, interference checks and individual print exports. I have a parameter file called EB01-Fusion-Parameters.csv. My first chassis part is a 194 × 60 × 5 mm deck, centred at X = 109 mm, Y = 0 mm, with its underside at Z = 70 mm. Use deckW for width and plateT for thickness.
+
+Start by helping me create a new blank Hybrid Design in millimetres. Stop after that first step.
