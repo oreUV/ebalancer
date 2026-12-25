@@ -1,0 +1,3 @@
+Model extents with simplified hardware, mm: 223.50 x 88.00 x 161.00
+No positive-volume overlaps above 0.001 mm3 between modeled components. Hardware, cable paths, ties and tolerances require physical checks.
+Individual STEPs reimported. Assembly solid counts checked. STL files each contain one watertight volume.

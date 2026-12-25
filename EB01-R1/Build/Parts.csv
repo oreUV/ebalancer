@@ -1,0 +1,9 @@
+Item,Qty,Print X mm,Print Y mm,Print Z mm,Solid cm3
+01_Battery_deck,1,194.0,60.0,15.0,63.71
+02_Electronics_bridge,1,196.0,60.0,15.0,62.95
+03_Rail_plusY,1,200.0,89.5,5.0,44.26
+04_Rail_minusY,1,200.0,89.5,5.0,44.26
+05_Nose,1,39.5,60.0,20.0,14.04
+06_Rear_BO_cradle,1,60.0,24.0,30.5,38.05
+07_Encoder_saddle_1,1,41.0,32.7,16.0,16.47
+08_Encoder_saddle_2,1,41.0,32.7,16.0,16.47
