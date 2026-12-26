@@ -1,6 +1,6 @@
 # Echo Balancer design conversation
 
-[Current chassis and editable mounting dimensions](EB01-R3/)
+[Current chassis and editable mounting dimensions](EB01-R5/)
 
 ## User
 
@@ -1526,3 +1526,22 @@ I’ll revise the mounts, check the assembled envelope including both wheels, an
 ## Assistant
 
 The revised assembly passes the CAD envelope check at 224.5 × 88 × 182 mm, including both wheels. I also found the original chat record and will publish the user and assistant messages with their available attachments.
+
+## R5 chassis and balance controller
+
+- [R5 chassis files](EB01-R5/) - revised rear BO cradle. The motor screw hole moved toward the wheel side, and the pocket grew 2 mm. The new `11_BO_spacer` replaces the old spacer. Check parts 06 and 11 against the real motor before printing.
+- [Balance sketch](control/Balance/Balance.ino) - adapted from the supplied `balance_rl`. It runs a 200 Hz LQR loop and picks one of three gain sets at 10 Hz with a Q-table.
+- [Training](control/train.py) and [simulation result](control/simulation.txt) - `python train.py --episodes 1500` writes `Balance/gains.h`. In the simulation, 7 of 200 runs fell with RL gain picking, and RMS tilt was about 0.6 deg. The gains come from a model with guessed motor values, so they are a starting point only.
+
+The sketch compiles for the Arduino Nano (10,456 bytes of program space, 520 bytes of RAM). It is **not tested on the real bike**.
+
+Before you power the motors:
+
+1. Motor output is off in `STAGE 0` (sensor check only). Upload and open the Serial Monitor at 115200 baud. Hold the bike upright and still.
+2. The pin numbers come from the Task 4B table. Check them against your PCB before you use `STAGE 1`.
+3. In `STAGE 1`, key `m` gives a 120 ms pulse to the front motor. Check the wheel moves toward the side the bike leans when you tilt it. Change `MOTOR_SIGN` or `IMU_SIGN` in the sketch if it moves the wrong way.
+4. Measure `COUNTS_PER_REV`, `VMAX` and `DEADBAND`. The values in the sketch are guesses.
+5. In `STAGE 2`, hold the bike up, press `z` to save the trim angle, then press `a` to arm. It stops after 3 seconds, or at 15 deg tilt, or if the wheel moves 12 cm. Press `x` to stop at any time.
+6. Keys: `t` prints sensor data, `z` saves the balance angle, `r` switches between RL gain picking and K1, `m` runs the motor pulse (stage 1), `a` arms (stage 2), `x` stops.
+
+Still missing: a written wiring diagram and a full calibration guide. The chat stopped before it made them.
