@@ -1,5 +1,7 @@
 # Echo Balancer design conversation
 
+[Arduino wiring, calibration and testing](control/README.md)
+
 [Current chassis and editable mounting dimensions](EB01-R5/)
 
 ## User
