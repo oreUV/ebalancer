@@ -1,0 +1,180 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [5 0 R 7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3095 >>
+stream
+.01 .42 .41 rg 0 836 595 6 re f
+.01 .42 .41 rg BT /F1 10 Tf 40 802 Td (MICRO UAV    /    DESIGN STUDY                                          500 g EXAMPLE     /     01) Tj ET
+.05 .18 .28 rg BT /F1 27 Tf 40 759 Td (Five wings for a micro aircraft) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 733 Td (Each wing covers 0.105 square metres. Dimensions are in mm. Drawings share a common scale.) Tj ET
+.01 .42 .41 rg 40 49 515 1 re f
+.05 .18 .28 rg BT /F0 10 Tf 40 29 Td (Preliminary sizing only. Verify competition limits, strength and flight stability before construction.) Tj ET
+.91 .96 .96 rg 40 709 515 1 re f
+q .01 .42 .41 rg 1 0 0 1 185 664 cm -112 24 m 0 24 l 112 24 l 112 -24 l 0 -24 l -112 -24 l h f Q
+.05 .18 .28 rg BT /F1 14 Tf 341 687 Td (Rectangular) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 667 Td (Span 700    /    Aspect ratio 4.67) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 650 Td (Chord 150) Tj ET
+.01 .42 .41 rg BT /F0 10 Tf 341 631 Td (Simple foam construction.) Tj ET
+.91 .96 .96 rg 40 601 515 1 re f
+q .01 .42 .41 rg 1 0 0 1 185 556 cm -112 16 m 0 32 l 112 16 l 112 -16 l 0 -32 l -112 -16 l h f Q
+.05 .18 .28 rg BT /F1 14 Tf 341 579 Td (Tapered) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 559 Td (Span 700    /    Aspect ratio 4.67) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 542 Td (Root 200    /    Tip 100) Tj ET
+.01 .42 .41 rg BT /F0 10 Tf 341 523 Td (Check for early tip stall.) Tj ET
+.91 .96 .96 rg 40 493 515 1 re f
+q .01 .42 .41 rg 1 0 0 1 185 448 cm 112 0 0 30.560000000000002 0 0 cm 1 0 m 1 .552 .552 1 0 1 c -.552 1 -1 .552 -1 0 c -1 -.552 -.552 -1 0 -1 c .552 -1 1 -.552 1 0 c h f Q
+.05 .18 .28 rg BT /F1 14 Tf 341 471 Td (Elliptical) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 451 Td (Span 700    /    Aspect ratio 4.67) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 434 Td (Root 191    /    Tip 0) Tj ET
+.01 .42 .41 rg BT /F0 10 Tf 341 415 Td (Curved edges need precise cutting.) Tj ET
+.91 .96 .96 rg 40 385 515 1 re f
+q .01 .42 .41 rg 1 0 0 1 185 340 cm -136 19.76 m 0 19.76 l 136 19.76 l 136 -19.76 l 0 -19.76 l -136 -19.76 l h f Q
+.05 .18 .28 rg BT /F1 14 Tf 341 363 Td (Long rectangular) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 343 Td (Span 850    /    Aspect ratio 6.88) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 326 Td (Chord 123.5) Tj ET
+.01 .42 .41 rg BT /F0 10 Tf 341 307 Td (Check spar bending and stiffness.) Tj ET
+.91 .96 .96 rg 40 277 515 1 re f
+q .01 .42 .41 rg 1 0 0 1 185 232 cm -96 28 m 0 28 l 96 28 l 96 -28 l 0 -28 l -96 -28 l h f Q
+.05 .18 .28 rg BT /F1 14 Tf 341 255 Td (Compact rectangular) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 235 Td (Span 600    /    Aspect ratio 3.43) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 341 218 Td (Chord 175) Tj ET
+.01 .42 .41 rg BT /F0 10 Tf 341 199 Td (Shorter span increases induced drag.) Tj ET
+.91 .96 .96 rg 40 72 515 90 re f
+.05 .18 .28 rg BT /F1 14 Tf 53 138 Td (First prototype) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 53 115 Td (Start with the 700 x 150 mm rectangle. It has one rib profile and a constant chord.) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 53 95 Td (Compare it with the tapered wing at the same mass, speed and span to isolate taper effects.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3561 >>
+stream
+.01 .42 .41 rg 0 836 595 6 re f
+.01 .42 .41 rg BT /F1 10 Tf 40 802 Td (MICRO UAV    /    DESIGN STUDY                                          500 g EXAMPLE     /     02) Tj ET
+.05 .18 .28 rg BT /F1 27 Tf 40 759 Td (Lift and wing sizing) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 733 Td (Assume sea-level air density of 1.225 kg/m3 and a total mass of 350 g empty plus 150 g payload.) Tj ET
+.01 .42 .41 rg 40 49 515 1 re f
+.05 .18 .28 rg BT /F0 10 Tf 40 29 Td (Preliminary sizing only. Verify competition limits, strength and flight stability before construction.) Tj ET
+.01 .42 .41 rg BT /F1 15 Tf 40 692 Td (01    Size the planform) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 664 Td (Rectangle     S = span x chord = 0.700 x 0.150 = 0.105 m2) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 643 Td (Tapered        S = span x \(root + tip\) / 2 = 0.700 x \(0.200 + 0.100\) / 2) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 622 Td (Ellipse          Root chord = 4S / \(pi x span\) = 0.191 m) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 601 Td (Aspect ratio = span squared / S.    Wing loading = 500 g / 10.5 dm2 = 47.62 g/dm2.) Tj ET
+.01 .42 .41 rg BT /F1 15 Tf 40 562 Td (02    Find the lift needed for level flight) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 533 Td (Weight = mass x gravity = 0.500 x 9.81 = 4.905 N) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 512 Td (Lift = 0.5 x air density x speed squared x area x lift coefficient \(CL\)) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 491 Td (At 10 m/s, required CL = 4.905 / \(0.5 x 1.225 x 100 x 0.105\) = 0.763.) Tj ET
+.05 .18 .28 rg 40 437 515 30 re f
+1 1 1 rg BT /F1 11 Tf 54 447 Td (Speed \(m/s\)) Tj ET
+1 1 1 rg BT /F1 11 Tf 217 447 Td (Lift at CL = 1 \(N\)) Tj ET
+1 1 1 rg BT /F1 11 Tf 380 447 Td (CL for level flight) Tj ET
+.91 .96 .96 rg 40 411 515 26 re f
+.05 .18 .28 rg BT /F0 11 Tf 54 419 Td (6) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 217 419 Td (2.32) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 380 419 Td (2.119) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 54 393 Td (7) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 217 393 Td (3.15) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 380 393 Td (1.556) Tj ET
+.91 .96 .96 rg 40 359 515 26 re f
+.05 .18 .28 rg BT /F0 11 Tf 54 367 Td (8) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 217 367 Td (4.12) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 380 367 Td (1.192) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 54 341 Td (9) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 217 341 Td (5.21) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 380 341 Td (0.942) Tj ET
+.91 .96 .96 rg 40 307 515 26 re f
+.05 .18 .28 rg BT /F0 11 Tf 54 315 Td (10) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 217 315 Td (6.43) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 380 315 Td (0.763) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 54 289 Td (11) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 217 289 Td (7.78) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 380 289 Td (0.630) Tj ET
+.91 .96 .96 rg 40 255 515 26 re f
+.05 .18 .28 rg BT /F0 11 Tf 54 263 Td (12) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 217 263 Td (9.26) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 380 263 Td (0.530) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 230 Td (All five wings give the same lift at equal speed and CL. Their attainable CL values can differ.) Tj ET
+.01 .42 .41 rg BT /F1 15 Tf 40 190 Td (03    Estimate stall speed) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 161 Td (Stall speed = square root of [2 x weight / \(air density x area x maximum CL\)].) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 138 Td (If maximum CL is 1.4, stall speed is 7.38 m/s. At 6 m/s the required CL exceeds this limit.) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 115 Td (A preliminary take-off estimate is 1.2 x stall speed, or 8.86 m/s. Verify with measured data.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3255 >>
+stream
+.01 .42 .41 rg 0 836 595 6 re f
+.01 .42 .41 rg BT /F1 10 Tf 40 802 Td (MICRO UAV    /    DESIGN STUDY                                          500 g EXAMPLE     /     03) Tj ET
+.05 .18 .28 rg BT /F1 27 Tf 40 759 Td (Drag and prototype checks) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 733 Td (Estimated induced drag in level flight at 10 m/s, assuming a span efficiency of 0.8 for every wing.) Tj ET
+.01 .42 .41 rg 40 49 515 1 re f
+.05 .18 .28 rg BT /F0 10 Tf 40 29 Td (Preliminary sizing only. Verify competition limits, strength and flight stability before construction.) Tj ET
+.01 .42 .41 rg BT /F1 15 Tf 40 693 Td (Induced drag by planform \(N\)) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 659 Td (Rectangular) Tj ET
+.01 .42 .41 rg 173 657 229.65107733439987 13 re f
+.05 .18 .28 rg BT /F1 11 Tf 500 659 Td (0.319) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 624 Td (Tapered) Tj ET
+.01 .42 .41 rg 173 622 229.65107733439987 13 re f
+.05 .18 .28 rg BT /F1 11 Tf 500 624 Td (0.319) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 589 Td (Elliptical) Tj ET
+.01 .42 .41 rg 173 587 229.65107733439987 13 re f
+.05 .18 .28 rg BT /F1 11 Tf 500 589 Td (0.319) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 554 Td (Long rectangular) Tj ET
+.01 .42 .41 rg 173 552 155.7495195762712 13 re f
+.05 .18 .28 rg BT /F1 11 Tf 500 554 Td (0.216) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 519 Td (Compact rectangular) Tj ET
+.01 .42 .41 rg 173 517 312.5806330384887 13 re f
+.05 .18 .28 rg BT /F1 11 Tf 500 519 Td (0.434) Tj ET
+.05 .18 .28 rg BT /F0 10 Tf 40 477 Td (Induced drag = weight squared / \(0.5 x air density x speed squared x pi x efficiency x span squared\).) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 452 Td (The three 700 mm wings tie because the model holds efficiency fixed. Profile drag is excluded.) Tj ET
+.01 .42 .41 rg BT /F1 15 Tf 40 406 Td (Airfoil comparison) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 379 Td (At 10 m/s, a 150 mm chord gives Reynolds number Re = density x speed x chord / viscosity) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 358 Td (of about 103,000 with dynamic viscosity 0.00001789 Pa s. The tapered tip is near 68,500.) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 337 Td (Compare Clark Y for ease of construction and S1223 for high lift. Also consider SD7037.) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 316 Td (In XFLR5, compare drag at CL = 0.763 and examine pitching moment and tip loading.) Tj ET
+.05 .18 .28 rg BT /F0 11 Tf 40 295 Td (Check the full wing and validate stall speed experimentally before relying on the estimate.) Tj ET
+.01 .42 .41 rg BT /F1 15 Tf 40 246 Td (Starting dimensions for the 700 mm rectangle) Tj ET
+.05 .18 .28 rg BT /F0 10.5 Tf 40 215 Td (Fuselage length 550 mm. Horizontal tail 280 x 75 mm. Vertical tail 110 mm high, mean chord 80 mm.) Tj ET
+.05 .18 .28 rg BT /F0 10.5 Tf 40 191 Td (Ailerons 180 x 30 mm each. Elevator 260 x 25 mm. Rudder 90 x 25 mm.) Tj ET
+.05 .18 .28 rg BT /F0 10.5 Tf 40 167 Td (Try 3 degrees of dihedral per side and 2 degrees of incidence in the initial model.) Tj ET
+.05 .18 .28 rg BT /F0 10.5 Tf 40 143 Td (Quarter chord is 37.5 mm behind the leading edge. Confirm the CG using a stability analysis.) Tj ET
+.05 .18 .28 rg BT /F0 10.5 Tf 40 119 Td (Check spar deflection, control travel, motor current and thrust before flying with payload.) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000408 00000 n 
+0000003554 00000 n 
+0000003690 00000 n 
+0000007302 00000 n 
+0000007439 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+10746
+%%EOF
