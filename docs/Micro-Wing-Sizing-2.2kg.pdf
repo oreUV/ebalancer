@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Count 10 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R] >>
+<< /Type /Pages /Count 16 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R] >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
@@ -12,9 +12,483 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 6 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
+<< /Length 3922 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (1    /    16) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (01    How much lift do we need?) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 716 Td (Read the large equation first. The line below substitutes the numbers for the 2.2 kg aircraft. A small) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 699.5 Td (letter below a symbol identifies which quantity it refers to.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 657 Td (Add the masses) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 631 Td (m is total mass in kilograms \(kg\). The subscripts e and p mean empty aircraft and payload. The) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 614.2 Td (empty aircraft includes the battery. Count the payload support once.) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 244.85 568 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 264.13 568 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 279.35 568 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 294.83 563.25 Td (e) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 305.28 568 Td (+) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 320.5 568 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 335.98 563.25 Td (p) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 515.23 568 Td (\(A1\)) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 193.92 509 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 209.78 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 222.32 509 Td (1.20) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 253.25 509 Td (kg) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 272.55 509 Td (+) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 285.09 509 Td (1.00) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 316.01 509 Td (kg) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 335.31 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 347.86 509 Td (2.20) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 378.78 509 Td (kg) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 467 Td (These are team targets. Replace them with the measured masses when the printed aircraft is ready.) Tj ET
+.7 .75 .75 RG 0.5 w 59 417 m 536 417 l S
+.09 .12 .15 rg BT /F1 16 Tf 59 381 Td (Convert mass to weight) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 355 Td (W is weight in newtons \(N\). Gravity g is 9.81 metres per second squared. L is total aerodynamic) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 338.2 Td (lift. In steady level flight, with negligible vertical thrust, L equals W.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 244.87 292 Td (L) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 260.98 292 Td (=) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 276.2 292 Td (W) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 298.63 292 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 313.85 292 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 333.13 292 Td (g) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 515.23 292 Td (\(A2\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 204.86 233 Td (W) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 223.29 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 235.83 233 Td (2.20) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 266.76 233 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 282.26 233 Td (9.81) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 313.18 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 325.73 233 Td (21.582) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 372.15 233 Td (N) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 191 Td (The wing and tail together must supply 21.582 N upward. If the tail pushes down, the wing alone) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 174.29999999999995 Td (must generate more than this.) Tj ET
+.91 .96 .96 rg 59 77 477 54 re f
+.01 .32 .35 rg BT /F1 11.5 Tf 72 109 Td (Adjacent symbols mean multiplication. Read m g as mass times gravity.) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 72 91 Td (Use 2.20 kg for mass and 21.582 N for the force in every lift calculation.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5444 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (2    /    16) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (02    What fixes the wing dimensions?) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 716 Td (The team prefers a rectangular wing with an aspect ratio from 6.3 to 6.5 and a chord from 180 to 200) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 699.5 Td (mm. Use the upper end of each range to obtain the largest area in that window.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 657 Td (Calculate the span) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 631 Td (b is the distance from tip to tip. The chord c runs from the front edge to the rear edge. Aspect ratio) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 614.2 Td (AR measures slenderness. For a rectangle it is span divided by chord.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 237.8 568 Td (AR) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 268.7 568 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 286.91125 572 m 306.58125 572 l S
+.09 .12 .15 rg BT /F2 17.1 Tf 290.41 578 Td (b) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 290.89 556 Td (c) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 309.58 568 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 327.79725 572 m 354.19575000000003 572 l S
+.09 .12 .15 rg BT /F2 17.1 Tf 331.3 578 Td (b) Tj ET
+.09 .12 .15 rg BT /F0 11.46 Tf 340.55 585.69 Td (2) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 334.18 556 Td (S) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 515.23 568 Td (\(A3\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 167.48 509 Td (b) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 179.03 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 191.57 509 Td (AR) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 216.9 509 Td (\327) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 232.4 509 Td (c) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 243.08 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 255.62 509 Td (6.5) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 278.8 509 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 294.3 509 Td (200) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 321.35 509 Td (mm) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 349.26 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 361.81 509 Td (1300) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 396.61 509 Td (mm) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 467 Td (The span is 1.300 m. Half of that is 650 mm. The 200 mm chord is 0.200 m. Divide millimetres by) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 450.3 Td (1,000 before using the lift equation.) Tj ET
+.7 .75 .75 RG 0.5 w 59 417 m 536 417 l S
+.09 .12 .15 rg BT /F1 16 Tf 59 381 Td (Calculate area and loading) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 355 Td (S is the wing area viewed from above, including the centre section. W divided by S gives the) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 338.2 Td (weight carried per square metre. Multiplying span by chord works for a rectangle.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 208.11 292 Td (S) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 223.17 292 Td (=) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 238.39 292 Td (b) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 252.39 292 Td (c) Tj ET
+.09 .12 .15 RG 0.85 w 298.32189999999997 296 m 325.5843 296 l S
+.09 .12 .15 rg BT /F2 17.1 Tf 301.82 302 Td (W) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 305.14 280 Td (S) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 328.58 292 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 346.8003 296 m 383.8941 296 l S
+.09 .12 .15 rg BT /F0 17.1 Tf 350.3 302 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 17.1 Tf 367.72 302 Td (g) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 358.53 280 Td (S) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 515.23 292 Td (\(A4\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 107.58 233 Td (S) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 119.99 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 132.54 233 Td (1.300) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 171.21 233 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 186.71 233 Td (0.200) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 225.39 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 237.93 233 Td (0.260) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 276.6 233 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 10.38 Tf 289.36 239.98000000000002 Td (2) Tj ET
+.09 .12 .15 RG 0.85 w 319.85409999999996 237 m 343.51289999999995 237 l S
+.09 .12 .15 rg BT /F2 13.950000000000001 Tf 323.35 243 Td (W) Tj ET
+.09 .12 .15 rg BT /F2 13.950000000000001 Tf 326.06 221 Td (S) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 346.51 233 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 362.0548999999999 237 m 410.90739999999994 237 l S
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 365.55 243 Td (21.582) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 369.04 221 Td (0.260) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 413.91 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 426.45 233 Td (83.01) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 465.12 233 Td (Pa) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 191 Td (The loading is 83.01 N per square metre. In mass units, divide 2,200 g by 26 square decimetres to) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 174.29999999999995 Td (obtain 84.62 g per square decimetre.) Tj ET
+.91 .96 .96 rg 59 77 477 54 re f
+.01 .32 .35 rg BT /F1 11.5 Tf 72 109 Td (Changing the chord changes both dimensions at fixed aspect ratio.) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 72 91 Td (Area equals AR times chord squared. A 10% shorter chord reduces area by 19%.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 5125 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (3    /    16) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (03    How does speed produce lift?) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 716 Td (Use the planned cruise airspeed of 15 m/s. True airspeed is speed relative to the surrounding air.) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 699.5 Td (Ground speed can differ in a headwind or tailwind.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 657 Td (Calculate dynamic pressure) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 631 Td (The Greek letter rho represents air density, here 1.225 kg per cubic metre. V is airspeed in m/s.) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 614.2 Td (Dynamic pressure q is measured in pascals \(Pa\). The small raised 2 means square the speed.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 248.07 568 Td (q) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 262.07 568 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 280.2865 572 m 299.9565 572 l S
+.09 .12 .15 rg BT /F0 17.1 Tf 283.79 578 Td (1) Tj ET
+.09 .12 .15 rg BT /F0 17.1 Tf 283.79 556 Td (2) Tj ET
+.09 .12 .15 rg BT /F4 19 Tf 302.96 568 Td (r) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 318.35 568 Td (V) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 332.76 576.55 Td (2) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 515.23 568 Td (\(A5\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 177.9 509 Td (q) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 189.45 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 201.99 509 Td (0.5) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 225.17 509 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 240.67 509 Td (1.225) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 279.34 509 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 294.84 509 Td (15) Tj ET
+.09 .12 .15 rg BT /F0 10.38 Tf 311.04 515.98 Td (2) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 320.33 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 332.88 509 Td (137.8125) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 394.8 509 Td (Pa) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 467 Td (Doubling the speed makes q four times larger. One pascal equals one newton per square metre.) Tj ET
+.7 .75 .75 RG 0.5 w 59 417 m 536 417 l S
+.09 .12 .15 rg BT /F1 16 Tf 59 381 Td (Find the required lift coefficient) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 355 Td (The lift coefficient CL is a number without units. It relates actual lift L to the pressure q times area) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 338.2 Td (S. Rearrange the formula by dividing both sides by q times S.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 191.39 292 Td (L) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 207.5 292 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 225.71796999999998 296 m 245.38797 296 l S
+.09 .12 .15 rg BT /F0 17.1 Tf 229.22 302 Td (1) Tj ET
+.09 .12 .15 rg BT /F0 17.1 Tf 229.22 280 Td (2) Tj ET
+.09 .12 .15 rg BT /F4 19 Tf 248.39 292 Td (r) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 263.78 292 Td (V) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 278.2 300.54999999999995 Td (2) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 289.36 292 Td (S) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 304.42 292 Td (C) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 317.8 287.25 Td (L) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 330.38 292 Td (=) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 345.59 292 Td (q) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 359.59 292 Td (S) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 374.66 292 Td (C) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 388.03 287.25 Td (L) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 515.23 292 Td (\(A6\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 167.06 233 Td (C) Tj ET
+.09 .12 .15 rg BT /F0 10.38 Tf 178.1 229.12 Td (L) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 188.55 233 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 204.08776749999998 237 m 232.79896749999997 237 l S
+.09 .12 .15 rg BT /F2 13.950000000000001 Tf 212.44 243 Td (L) Tj ET
+.09 .12 .15 rg BT /F2 13.950000000000001 Tf 207.59 221 Td (q) Tj ET
+.09 .12 .15 rg BT /F2 13.950000000000001 Tf 218.05 221 Td (S) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 235.8 233 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 251.34096749999998 237 m 362.97096750000003 237 l S
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 286.23 243 Td (21.582) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 254.84 221 Td (137.8125) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 310.64 221 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 324.59 221 Td (0.260) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 365.97 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 378.51 233 Td (0.6023) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 191 Td (At cruise the aircraft needs a lift coefficient near 0.602. Use this value to compare airfoil drag at) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 174.29999999999995 Td (the intended operating point.) Tj ET
+.91 .96 .96 rg 59 77 477 54 re f
+.01 .32 .35 rg BT /F1 11.5 Tf 72 109 Td (The coefficient is not a force.) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 72 91 Td (A coefficient of 0.602 at 15 m/s gives the same lift as 1.355 at 10 m/s.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 5334 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (4    /    16) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (04    How slow can it fly?) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 716 Td (Stall occurs when the wing exceeds its critical angle of attack. For steady level flight we can estimate) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 699.5 Td (the speed at which the aircraft needs all the lift it can produce.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 657 Td (Calculate the stall speed) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 631 Td (Vs is the one-g stall speed. CL,max is the highest lift coefficient the complete aircraft can achieve.) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 614.2 Td (Assume 1.45 for this example. The radical sign means take the square root of the entire fraction.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 225.51 568 Td (V) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 239.93 563.25 Td (s) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 249.68 568 Td (=) Tj ET
+.09 .12 .15 RG 1 w 267.8941195 571 m 271.8941195 574 l S
+.09 .12 .15 RG 1.6 w 271.8941195 574 m 277.8941195 555 l S
+.09 .12 .15 RG 1 w 277.8941195 555 m 283.8941195 595 l S
+.09 .12 .15 RG 0.85 w 283.8941195 595 m 366.4918505 595 l S
+.09 .12 .15 RG 0.85 w 285.8941195 572 m 366.4918505 572 l S
+.09 .12 .15 rg BT /F0 17.1 Tf 309.73 578 Td (2) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 322.4 578 Td (W) Tj ET
+.09 .12 .15 rg BT /F4 17.1 Tf 289.39 556 Td (r) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 303.25 556 Td (S) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 316.87 556 Td (C) Tj ET
+.09 .12 .15 rg BT /F0 11.46 Tf 328.98 551.73 Td (L,max) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 515.23 568 Td (\(A7\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 166.6 509 Td (V) Tj ET
+.09 .12 .15 rg BT /F0 10.38 Tf 178.49 505.12 Td (s) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 186.63 509 Td (=) Tj ET
+.09 .12 .15 RG 1 w 202.17538249999998 512 m 206.17538249999998 515 l S
+.09 .12 .15 RG 1.6 w 206.17538249999998 515 m 212.17538249999998 496 l S
+.09 .12 .15 RG 1 w 212.17538249999998 496 m 218.17538249999998 536 l S
+.09 .12 .15 RG 0.85 w 218.17538249999998 536 m 352.7328825 536 l S
+.09 .12 .15 RG 0.85 w 220.17538249999998 513 m 352.7328825 513 l S
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 253.32 519 Td (2) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 263.79 519 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 277.74 519 Td (21.582) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 223.68 497 Td (1.225) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 258.55 497 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 272.5 497 Td (0.260) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 307.38 497 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 321.33 497 Td (1.45) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 355.73 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 368.27 509 Td (9.67) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 399.2 509 Td (m/s) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 467 Td (A larger wing or higher maximum lift coefficient lowers the predicted stall speed. Increasing) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 450.3 Td (weight raises it. The value 1.45 needs experimental confirmation.) Tj ET
+.7 .75 .75 RG 0.5 w 59 417 m 536 417 l S
+.09 .12 .15 rg BT /F1 16 Tf 59 381 Td (Estimate a launch speed for comparison) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 355 Td (For an initial comparison only, set the release airspeed 20% above the calculated stall speed.) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 338.2 Td (Multiplying by 1.20 adds that margin. The subscript launch denotes release airspeed.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 230.85 292 Td (V) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 245.27 287.25 Td (launch) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 284.01 292 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 299.23 292 Td (1.20) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 336.98 292 Td (V) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 351.39 287.25 Td (s) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 515.23 292 Td (\(A8\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 186.63 233 Td (V) Tj ET
+.09 .12 .15 rg BT /F0 10.38 Tf 198.52 229.12 Td (launch) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 230.31 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 242.85 233 Td (1.20) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 273.78 233 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 289.28 233 Td (9.668) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 327.95 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 340.49 233 Td (11.60) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 379.17 233 Td (m/s) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 191 Td (The rounded result is about 41.8 km/h. This estimate does not establish a safe throw speed. The) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 174.29999999999995 Td (aircraft must also accelerate, stay controllable and avoid excessive height loss.) Tj ET
+.91 .96 .96 rg 59 77 477 54 re f
+.01 .32 .35 rg BT /F1 11.5 Tf 72 109 Td (Check the assumption before committing to the wing.) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 72 91 Td (If maximum CL is only 1.30, stall speed rises to 10.21 m/s at the same mass.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 5571 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (5    /    16) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (05    Why choose a 200 mm chord?) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 716 Td (Work backwards from a design goal. We want a predicted stall speed no higher than 10 m/s at 2.20) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 699.5 Td (kg. This is a team design target, not a verified competition requirement.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 657 Td (Solve for the minimum area) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 631 Td (Smin is the smallest area that meets the target at the assumed maximum lift coefficient. V is the) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 614.2 Td (target stall speed. Square the speed before dividing.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 223.87 568 Td (S) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 235.14 563.25 Td (min) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 259.75 568 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 277.9615245 572 m 368.1263555 572 l S
+.09 .12 .15 rg BT /F0 17.1 Tf 306.58 578 Td (2) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 319.25 578 Td (W) Tj ET
+.09 .12 .15 rg BT /F4 17.1 Tf 281.46 556 Td (r) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 295.31 556 Td (V) Tj ET
+.09 .12 .15 rg BT /F0 11.46 Tf 308.36 563.69 Td (2) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 318.51 556 Td (C) Tj ET
+.09 .12 .15 rg BT /F0 11.46 Tf 330.61 551.73 Td (L,max) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 515.23 568 Td (\(A9\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 171.03 509 Td (S) Tj ET
+.09 .12 .15 rg BT /F0 10.38 Tf 180.35 505.12 Td (min) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 200.61 509 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 216.15365500000001 513 m 336.946905 513 l S
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 243.42 519 Td (2) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 253.88 519 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 267.83 519 Td (21.582) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 219.65 497 Td (1.225) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 254.53 497 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 268.48 497 Td (10) Tj ET
+.09 .12 .15 rg BT /F0 9.35 Tf 283.13 503.28 Td (2) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 291.59 497 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 305.54 497 Td (1.45) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 339.95 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 352.49 509 Td (0.2430) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 398.91 509 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 10.38 Tf 411.67 515.98 Td (2) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 467 Td (The selected 0.260 square metres exceeds this minimum by about 7%. A rough surface or added) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 450.3 Td (mass can consume that allowance.) Tj ET
+.7 .75 .75 RG 0.5 w 59 417 m 536 417 l S
+.09 .12 .15 rg BT /F1 16 Tf 59 381 Td (Convert the minimum area into a chord) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 355 Td (For a rectangular wing, b equals AR times c. Substitute that into S = b c to obtain S = AR times c) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 338.2 Td (squared. Divide by AR and take the square root to find the minimum chord.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 241.29 292 Td (c) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 250.43 287.25 Td (min) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 275.04 292 Td (=) Tj ET
+.09 .12 .15 RG 1 w 293.252594 295 m 297.252594 298 l S
+.09 .12 .15 RG 1.6 w 297.252594 298 m 303.252594 279 l S
+.09 .12 .15 RG 1 w 303.252594 279 m 309.252594 319 l S
+.09 .12 .15 RG 0.85 w 309.252594 319 m 350.707286 319 l S
+.09 .12 .15 RG 0.85 w 311.252594 296 m 350.707286 296 l S
+.09 .12 .15 rg BT /F2 17.1 Tf 314.75 302 Td (S) Tj ET
+.09 .12 .15 rg BT /F0 11.46 Tf 324.96 297.73 Td (min) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 317.04 280 Td (AR) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 509.73 292 Td (\(A10\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 162.4 233 Td (c) Tj ET
+.09 .12 .15 rg BT /F0 10.38 Tf 169.98 229.12 Td (min) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 190.24 233 Td (=) Tj ET
+.09 .12 .15 RG 1 w 205.78478 236 m 209.78478 239 l S
+.09 .12 .15 RG 1.6 w 209.78478 239 m 215.78478 220 l S
+.09 .12 .15 RG 1 w 215.78478 220 m 221.78478 260 l S
+.09 .12 .15 RG 0.85 w 221.78478 260 m 272.63728000000003 260 l S
+.09 .12 .15 RG 0.85 w 223.78478 237 m 272.63728000000003 237 l S
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 227.28 243 Td (0.2430) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 237.75 221 Td (6.5) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 275.64 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 288.18 233 Td (0.1934) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 334.6 233 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 350.46 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 363.01 233 Td (193.4) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 401.68 233 Td (mm) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 191 Td (A 190 mm chord misses the target at AR 6.5. Both 195 mm and 200 mm pass the calculation. The) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 174.29999999999995 Td (200 mm option provides more area within the preferred range.) Tj ET
+.91 .96 .96 rg 59 77 477 54 re f
+.01 .32 .35 rg BT /F1 11.5 Tf 72 109 Td (The result is conditional.) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 72 91 Td (At AR 6.3 the minimum rises to 196.4 mm, so 195 mm no longer meets the target.) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 4842 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (6    /    16) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (06    What should we test?) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 716 Td (Airfoil comparisons need the airflow conditions. Structural checks need the load on the wing joint.) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 699.5 Td (The two calculations below give starting values for those separate tests.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 657 Td (Match the airflow in the simulation) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 631 Td (Re is the Reynolds number. It has no units. The Greek letter mu denotes dynamic viscosity, here) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 614.2 Td (0.0000181 Pa s. Use the local chord c in metres, air density rho and speed V.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 249.57 568 Td (Re) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 275.18 568 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 293.3977 572 m 342.4273 572 l S
+.09 .12 .15 rg BT /F4 17.1 Tf 296.9 578 Td (r) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 310.75 578 Td (V) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 327.21 578 Td (c) Tj ET
+.09 .12 .15 rg BT /F4 17.1 Tf 310.99 556 Td (m) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 509.73 568 Td (\(A11\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 181.81 509 Td (Re) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 202.83 509 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 218.37525 513 m 340.47025 513 l S
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 221.88 519 Td (1.225) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 256.75 519 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 270.7 519 Td (15) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 288.14 519 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 302.09 519 Td (0.200) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 248.03 497 Td (0.0000181) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 343.47 509 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 356.01 509 Td (203,039) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 467 Td (Use about 203,000 at cruise and 131,000 near stall. Screen airfoils at both conditions. Verify how) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 450.3 Td (the printed surface changes the result.) Tj ET
+.7 .75 .75 RG 0.5 w 59 417 m 536 417 l S
+.09 .12 .15 rg BT /F1 16 Tf 59 381 Td (Estimate bending at each wing root) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 355 Td (Mroot is the bending moment where one half-wing meets the body. Load factor n equals lift) Tj ET
+.09 .12 .15 rg BT /F0 11.8 Tf 59 338.2 Td (divided by weight. Assume lift is spread uniformly. Use full wingspan b in this formula.) Tj ET
+.09 .12 .15 rg BT /F2 19 Tf 239.14 292 Td (M) Tj ET
+.09 .12 .15 rg BT /F0 12.73 Tf 256.73 287.25 Td (root) Tj ET
+.09 .12 .15 rg BT /F0 19 Tf 282.04 292 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 300.256315 296 m 352.85871499999996 296 l S
+.09 .12 .15 rg BT /F2 17.1 Tf 303.76 302 Td (n) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 316.43 302 Td (W) Tj ET
+.09 .12 .15 rg BT /F2 17.1 Tf 336.69 302 Td (b) Tj ET
+.09 .12 .15 rg BT /F0 17.1 Tf 320.22 280 Td (8) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 509.73 292 Td (\(A12\)) Tj ET
+.09 .12 .15 rg BT /F2 15.5 Tf 166.99 233 Td (M) Tj ET
+.09 .12 .15 rg BT /F0 10.38 Tf 181.47 229.12 Td (root) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 202.3 233 Td (=) Tj ET
+.09 .12 .15 RG 0.85 w 217.84486749999996 237 m 339.9398675 237 l S
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 221.34 243 Td (3) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 231.81 243 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 245.76 243 Td (21.582) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 287.61 243 Td (\327) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 301.56 243 Td (1.300) Tj ET
+.09 .12 .15 rg BT /F0 13.950000000000001 Tf 273.66 221 Td (8) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 342.94 233 Td (=) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 355.48 233 Td (10.52) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 394.16 233 Td (N) Tj ET
+.09 .12 .15 rg BT /F0 15.5 Tf 409.15 233 Td (m) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 191 Td (Each side carries half the total lift. Its equivalent force acts one quarter of the full span from the) Tj ET
+.09 .12 .15 rg BT /F0 11.7 Tf 59 174.29999999999995 Td (root. Multiplying one half by one quarter gives the factor one eighth.) Tj ET
+.91 .96 .96 rg 59 77 477 54 re f
+.01 .32 .35 rg BT /F1 11.5 Tf 72 109 Td (A load factor of 3 is an illustration, not a strength requirement.) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 72 91 Td (At n = 1 the root moment is 3.51 N m. Check the actual spar and joint under load.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
 << /Length 3967 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
@@ -22,7 +496,7 @@ stream
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (1    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (7    /    16) Tj ET
 .09 .12 .15 rg BT /F1 24 Tf 59 748 Td (How to size a Micro Class wing) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 710 Td (Start with a rectangular wing 1,300 mm from tip to tip and 200 mm from front to back. Those) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 693 Td (two measurements give enough area for a predicted stall speed below 10 m/s at 2.2 kg. The) Tj ET
@@ -57,22 +531,22 @@ stream
 .09 .12 .15 rg BT /F0 12 Tf 59 293 Td (acceleration of 9.81 m/s\262. Air density falls at higher altitude and in hotter air. Less dense air) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 276 Td (means less lift at the same true airspeed.) Tj ET
 .09 .12 .15 rg BT /F1 16 Tf 59 229 Td (3     Where to find each answer) Tj ET
-.01 .32 .35 rg BT /F1 11 Tf 60 198 Td (02-03) Tj ET
+.01 .32 .35 rg BT /F1 11 Tf 60 198 Td (08-09) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 113 198 Td (What do the dimensions mean, and why choose 200 mm?) Tj ET
-.01 .32 .35 rg BT /F1 11 Tf 60 175 Td (04-05) Tj ET
+.01 .32 .35 rg BT /F1 11 Tf 60 175 Td (10-11) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 113 175 Td (How much lift is needed? What speed leaves enough margin?) Tj ET
-.01 .32 .35 rg BT /F1 11 Tf 60 152 Td (06-07) Tj ET
+.01 .32 .35 rg BT /F1 11 Tf 60 152 Td (12-13) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 113 152 Td (Which alternatives fit, and how should the launch graph be read?) Tj ET
-.01 .32 .35 rg BT /F1 11 Tf 60 129 Td (08-09) Tj ET
+.01 .32 .35 rg BT /F1 11 Tf 60 129 Td (14-15) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 113 129 Td (How do airfoil shape, printing and mass affect the result?) Tj ET
-.01 .32 .35 rg BT /F1 11 Tf 60 106 Td (10) Tj ET
+.01 .32 .35 rg BT /F1 11 Tf 60 106 Td (16) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 113 106 Td (What should the team measure before committing to the design?) Tj ET
 endstream
 endobj
-7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 8 0 R >>
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 20 0 R >>
 endobj
-8 0 obj
+20 0 obj
 << /Length 4984 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
@@ -80,7 +554,7 @@ stream
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (2    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (8    /    16) Tj ET
 .09 .12 .15 rg BT /F1 30 Tf 131.63 736 Td (Reading the wing drawing) Tj ET
 .29 .34 .38 rg BT /F2 16 Tf 85.96 707 Td (Span is measured from tip to tip. Chord is measured front to back.) Tj ET
 .01 .32 .35 rg BT /F3 9 Tf 128.66 676 Td (HAND-LAUNCHED AIRCRAFT     /     1.20 kg EMPTY     +     1.00 kg PAYLOAD) Tj ET
@@ -154,10 +628,10 @@ stream
 .09 .12 .15 rg BT /F0 11.5 Tf 59 77 Td (calculation.) Tj ET
 endstream
 endobj
-9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 10 0 R >>
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 22 0 R >>
 endobj
-10 0 obj
+22 0 obj
 << /Length 3719 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
@@ -165,7 +639,7 @@ stream
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (3    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (9    /    16) Tj ET
 .09 .12 .15 rg BT /F1 24 Tf 59 748 Td (1   Geometry and loading) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 711 Td (The team specified a span below 1,500 mm, a chord of 180 to 200 mm and an aspect ratio) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 694 Td (between 6 and 7. For a rectangle, area S equals span b times chord c. Aspect ratio AR equals) Tj ET
@@ -206,18 +680,18 @@ stream
 .09 .12 .15 rg BT /F0 11 Tf 59 90 Td (Loading means supported weight per area. Divide 2.20 kg by 0.260 m\262 for 8.46 kg/m\262 or 84.62 g/dm\262.) Tj ET
 endstream
 endobj
-11 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 12 0 R >>
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 24 0 R >>
 endobj
-12 0 obj
-<< /Length 3177 >>
+24 0 obj
+<< /Length 3178 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
 .29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (4    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 493.22 38 Td (10    /    16) Tj ET
 .09 .12 .15 rg BT /F1 24 Tf 59 748 Td (Worked example    /    Lift at 15 m/s) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 711 Td (Mass tells you how much matter the aircraft carries. Weight is the downward force of gravity.) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 694 Td (Multiply 2.20 kg by 9.81 m/s\262 to get 21.582 newtons \(N\). In straight, steady, level flight the total) Tj ET
@@ -248,18 +722,18 @@ stream
 .09 .12 .15 rg BT /F0 11.5 Tf 74 104 Td (must produce a larger coefficient, usually by increasing its angle of attack.) Tj ET
 endstream
 endobj
-13 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 14 0 R >>
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 26 0 R >>
 endobj
-14 0 obj
-<< /Length 4400 >>
+26 0 obj
+<< /Length 4401 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
 .29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (5    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 493.22 38 Td (11    /    16) Tj ET
 .09 .12 .15 rg BT /F1 24 Tf 59 748 Td (Worked example    /    Stall speed) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 711 Td (As the wing angle increases, lift usually rises until airflow separates over enough of the wing to) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 694 Td (limit lift. The highest attainable coefficient is called maximum CL. Stall is associated with this) Tj ET
@@ -316,18 +790,18 @@ stream
 .09 .12 .15 rg BT /F0 10.5 Tf 59 83 Td (Conversion: multiply m/s by 3.6 to obtain km/h. All calculations use unrounded intermediate values.) Tj ET
 endstream
 endobj
-15 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 16 0 R >>
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 28 0 R >>
 endobj
-16 0 obj
-<< /Length 6655 >>
+28 0 obj
+<< /Length 6656 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
 .29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (6    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 493.22 38 Td (12    /    16) Tj ET
 .09 .12 .15 rg BT /F1 24 Tf 59 748 Td (2   Wing selection) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 713 Td (All nine options carry 2.2 kg. Holding maximum CL at 1.45 isolates the effect of wing area.) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 696 Td (Option H has the lowest predicted stall speed within the preferred range. Option I gives a lower) Tj ET
@@ -424,18 +898,18 @@ q .01 .32 .35 RG .91 .96 .96 rg .9 w 1 0 0 1 198 173 cm -133.9 16.48 m 0 24.72 l
 .09 .12 .15 rg BT /F0 11.5 Tf 59 86.5 Td (area. K keeps the area but exceeds both local chord limits.) Tj ET
 endstream
 endobj
-17 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 18 0 R >>
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 30 0 R >>
 endobj
-18 0 obj
-<< /Length 13651 >>
+30 0 obj
+<< /Length 13652 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
 .29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (7    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 493.22 38 Td (13    /    16) Tj ET
 .09 .12 .15 rg BT /F1 24 Tf 59 748 Td (3   Lift and hand launch) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 713 Td (Read airspeed along the bottom and required CL up the left. The curve above the dashed line) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 696 Td (requires more lift than the assumed wing can deliver.) Tj ET
@@ -605,18 +1079,18 @@ stream
 .29 .34 .38 rg BT /F0 11 Tf 517.67 81 Td (\(12\)) Tj ET
 endstream
 endobj
-19 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 20 0 R >>
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 32 0 R >>
 endobj
-20 0 obj
-<< /Length 3572 >>
+32 0 obj
+<< /Length 3573 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
 .29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (8    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 493.22 38 Td (14    /    16) Tj ET
 .09 .12 .15 rg BT /F1 24 Tf 59 748 Td (Airfoil shape and surface finish) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 711 Td (An airfoil is the profile you see when looking along the span. The rounded front is the leading) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 694 Td (edge. The thin rear is the trailing edge. The straight line joining them is the chord line. This) Tj ET
@@ -656,18 +1130,18 @@ q .01 .32 .35 RG .91 .96 .96 rg 1.1 w 100 576 m 100 625 250 625 495 576 c 280 58
 .09 .12 .15 rg BT /F0 11 Tf 59 84 Td (Angle of attack is the angle between the chord line and the oncoming airflow.) Tj ET
 endstream
 endobj
-21 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 22 0 R >>
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 34 0 R >>
 endobj
-22 0 obj
-<< /Length 4812 >>
+34 0 obj
+<< /Length 4813 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
 .29 .34 .38 rg BT /F3 8.5 Tf 376.98 802 Td (WING DESIGN     /     WORKED GUIDE) Tj ET
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 498.22 38 Td (9    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 493.22 38 Td (15    /    16) Tj ET
 .09 .12 .15 rg BT /F1 24 Tf 59 748 Td (4   What to verify before printing) Tj ET
 .01 .32 .35 rg BT /F1 10 Tf 59 704 Td (Table 3.) Tj ET
 .29 .34 .38 rg BT /F2 10.5 Tf 112 704 Td (Stall speed in m/s for the 1,300 mm wing. Each column assumes a different maximum CL.) Tj ET
@@ -727,10 +1201,10 @@ stream
 .29 .34 .38 rg BT /F2 10 Tf 59 71 Td (and original reference area were not independently verified. No flight or simulation results are claimed.) Tj ET
 endstream
 endobj
-23 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 25 0 R /F3 26 0 R /F4 27 0 R >> >> /Contents 24 0 R >>
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 37 0 R /F3 38 0 R /F4 39 0 R >> >> /Contents 36 0 R >>
 endobj
-24 0 obj
+36 0 obj
 << /Length 4190 >>
 stream
 .01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
@@ -738,7 +1212,7 @@ stream
 .01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
 .7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
 .29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
-.29 .34 .38 rg BT /F0 10 Tf 493.22 38 Td (10    /    10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 493.22 38 Td (16    /    16) Tj ET
 .09 .12 .15 rg BT /F1 24 Tf 59 748 Td (Before freezing the dimensions) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 710 Td (Compare E, G and H using the same airfoil, surface finish and payload. Their predicted) Tj ET
 .09 .12 .15 rg BT /F0 12 Tf 59 693 Td (performance is close. A measured mass difference can change which wing gives the lower stall) Tj ET
@@ -790,47 +1264,59 @@ stream
 .09 .12 .15 rg BT /F0 10 Tf 59 80 Td (Inputs are from the supplied team brief and comparison. The official rulebook was not independently verified.) Tj ET
 endstream
 endobj
-25 0 obj
+37 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
 endobj
-26 0 obj
+38 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
-27 0 obj
+39 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Symbol >>
 endobj
 xref
-0 28
+0 40
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000177 00000 n 
-0000000276 00000 n 
-0000000374 00000 n 
-0000000543 00000 n 
-0000004561 00000 n 
-0000004730 00000 n 
-0000009765 00000 n 
-0000009935 00000 n 
-0000013706 00000 n 
-0000013877 00000 n 
-0000017106 00000 n 
-0000017277 00000 n 
-0000021729 00000 n 
-0000021900 00000 n 
-0000028607 00000 n 
-0000028778 00000 n 
-0000042482 00000 n 
-0000042653 00000 n 
-0000046277 00000 n 
-0000046448 00000 n 
-0000051312 00000 n 
-0000051483 00000 n 
-0000055725 00000 n 
-0000055799 00000 n 
-0000055870 00000 n 
+0000000219 00000 n 
+0000000318 00000 n 
+0000000416 00000 n 
+0000000585 00000 n 
+0000004558 00000 n 
+0000004727 00000 n 
+0000010222 00000 n 
+0000010392 00000 n 
+0000015569 00000 n 
+0000015740 00000 n 
+0000021126 00000 n 
+0000021297 00000 n 
+0000026920 00000 n 
+0000027091 00000 n 
+0000031985 00000 n 
+0000032156 00000 n 
+0000036175 00000 n 
+0000036346 00000 n 
+0000041382 00000 n 
+0000041553 00000 n 
+0000045324 00000 n 
+0000045495 00000 n 
+0000048725 00000 n 
+0000048896 00000 n 
+0000053349 00000 n 
+0000053520 00000 n 
+0000060228 00000 n 
+0000060399 00000 n 
+0000074104 00000 n 
+0000074275 00000 n 
+0000077900 00000 n 
+0000078071 00000 n 
+0000082936 00000 n 
+0000083107 00000 n 
+0000087349 00000 n 
+0000087423 00000 n 
+0000087494 00000 n 
 trailer
-<< /Size 28 /Root 1 0 R >>
+<< /Size 40 /Root 1 0 R >>
 startxref
-55938
+87562
 %%EOF
