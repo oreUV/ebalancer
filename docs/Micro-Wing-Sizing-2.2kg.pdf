@@ -1,0 +1,543 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 5 /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 15 0 R /F3 16 0 R /F4 17 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5017 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 373.36 802 Td (WING DESIGN     /     RESEARCH NOTE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 503.22 38 Td (1    /    5) Tj ET
+.09 .12 .15 rg BT /F1 30 Tf 146.85 736 Td (Preliminary wing sizing) Tj ET
+.29 .34 .38 rg BT /F2 16 Tf 112.22 707 Td (A comparison of three aircraft and nine rectangular wings) Tj ET
+.01 .32 .35 rg BT /F3 9 Tf 128.66 676 Td (HAND-LAUNCHED AIRCRAFT     /     1.20 kg EMPTY     +     1.00 kg PAYLOAD) Tj ET
+.7 .75 .75 RG 0.5 w 59 654 m 536 654 l S
+.09 .12 .15 rg BT /F0 12 Tf 59 626 Td (Use a 1,300 mm span and 200 mm constant chord for the first simulation. This wing provides the) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 609 Td (largest area within the preferred aspect ratio range. Its estimated stall speed is 9.67 m/s, provided) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 592 Td (the complete aircraft reaches a maximum lift coefficient of 1.45.) Tj ET
+.01 .32 .35 RG 0.65 w 90 547 m 480 547 l S
+.01 .32 .35 RG 0.65 w 90 551 m 90 543 l S
+.01 .32 .35 RG 0.65 w 480 551 m 480 543 l S
+.01 .32 .35 rg BT /F0 11 Tf 262.69 554 Td (1,300 mm) Tj ET
+.91 .96 .96 rg 90 472 390 60 re f
+.01 .32 .35 RG 90 472 390 60 re S
+.01 .32 .35 RG 1 w 285 537 m 285 470 l S
+.01 .32 .35 RG 0.65 w 495 532 m 495 472 l S
+.01 .32 .35 RG 0.65 w 491 532 m 499 532 l S
+.01 .32 .35 RG 0.65 w 491 472 m 499 472 l S
+.01 .32 .35 rg BT /F0 11 Tf 503 498 Td (200) Tj ET
+.01 .32 .35 RG 0.65 w 90 448 m 285 448 l S
+.01 .32 .35 RG 0.65 w 90 452 m 90 444 l S
+.01 .32 .35 RG 0.65 w 285 452 m 285 444 l S
+.01 .32 .35 rg BT /F0 11 Tf 169.32 455 Td (650 mm) Tj ET
+.01 .32 .35 rg BT /F2 12 Tf 322 497 Td (Right half-wing) Tj ET
+.01 .32 .35 rg BT /F2 12 Tf 148 497 Td (Left half-wing) Tj ET
+.01 .32 .35 rg BT /F1 10 Tf 59 426 Td (Figure 1.) Tj ET
+.29 .34 .38 rg BT /F2 10.5 Tf 112 426 Td (Rectangular planform. The centre line divides the span into two equal panels.) Tj ET
+.01 .32 .35 rg BT /F1 10 Tf 59 384 Td (Table 1.) Tj ET
+.29 .34 .38 rg BT /F2 10.5 Tf 112 384 Td (Design cases at their respective loaded masses. HORNETS uses the quoted reference area.) Tj ET
+.09 .12 .15 RG 0.8 w 59 367 m 536 367 l S
+.09 .12 .15 rg BT /F1 10.5 Tf 65 352 Td (Quantity) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 235.23 352 Td (Earlier example) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 371.41 352 Td (HORNETS) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 488.16 352 Td (Proposed) Tj ET
+.7 .75 .75 RG 0.5 w 59 346 m 536 346 l S
+.09 .12 .15 rg BT /F0 11.2 Tf 65 331 Td (Loaded mass \(kg\)) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 285.4 331 Td (0.50) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 402.4 331 Td (1.80) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 331 Td (2.20) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 310 Td (Span \(mm\)) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 288.2 310 Td (700) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 396.8 310 Td (1,082) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 503.8 310 Td (1,300) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 289 Td (Chord \(mm\)) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 288.2 289 Td (150) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 405.2 289 Td (142) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 512.2 289 Td (200) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 268 Td (Reference area \(m\262\)) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 279.8 268 Td (0.105) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 396.8 268 Td (0.142) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 503.8 268 Td (0.260) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 247 Td (Aspect ratio) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 285.4 247 Td (4.67) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 402.4 247 Td (8.24) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 247 Td (6.50) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 226 Td (Mass loading \(g/dm\262\)) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 279.8 226 Td (47.62) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 391.2 226 Td (126.76) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 503.8 226 Td (84.62) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 205 Td (Assumed maximum CL) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 285.4 205 Td (1.40) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 402.4 205 Td (1.45) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 205 Td (1.45) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 184 Td (Stall speed \(m/s\)) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 285.4 184 Td (7.38) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 396.8 184 Td (11.83) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 184 Td (9.67) Tj ET
+.09 .12 .15 RG 0.7 w 59 176 m 536 176 l S
+.09 .12 .15 rg BT /F1 16 Tf 59 135 Td (Why the earlier geometry changes) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 110 Td (At 2.2 kg, the earlier 700 mm wing would stall at 15.21 m/s even with a maximum lift coefficient of) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 93.5 Td (1.45. That exceeds the proposed 15 m/s cruise speed. Its motor and tail sizes also need a fresh) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 77 Td (calculation.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 15 0 R /F3 16 0 R /F4 17 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3688 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 373.36 802 Td (WING DESIGN     /     RESEARCH NOTE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 503.22 38 Td (2    /    5) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (1   Geometry and loading) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 711 Td (The team specified a span below 1,500 mm, a chord of 180 to 200 mm and an aspect ratio between) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 694 Td (6 and 7. The preferred range is 6.3 to 6.5. For a rectangular wing, span b and chord c determine) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 677 Td (both the area S and the aspect ratio AR.) Tj ET
+.09 .12 .15 rg BT /F2 14 Tf 197.96 637 Td (S = b c = 1.300 \327 0.200 = 0.260 m\262) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 523.17 637 Td (\(1\)) Tj ET
+.09 .12 .15 rg BT /F2 14 Tf 208.16 592 Td (AR  =) Tj ET
+.09 .12 .15 rg BT /F2 13 Tf 263.5 600 Td (b\262) Tj ET
+.09 .12 .15 RG 0.65 w 252.5 595 m 287.5 595 l S
+.09 .12 .15 rg BT /F2 13 Tf 266.39 581 Td (S) Tj ET
+.09 .12 .15 rg BT /F0 14 Tf 297.5 592 Td (=   b / c   =   6.50) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 523.17 592 Td (\(2\)) Tj ET
+.09 .12 .15 rg BT /F2 14 Tf 175.94 545 Td (W = m g = \(1.20 + 1.00\) \327 9.81 = 21.582 N) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 523.17 545 Td (\(3\)) Tj ET
+.09 .12 .15 rg BT /F2 14 Tf 177.65 499 Td (W / S  =) Tj ET
+.09 .12 .15 rg BT /F2 13 Tf 245.81 507 Td (21.582 N) Tj ET
+.09 .12 .15 RG 0.65 w 234.44299999999998 502 m 305.557 502 l S
+.09 .12 .15 rg BT /F2 13 Tf 245.44 488 Td (0.260 m\262) Tj ET
+.09 .12 .15 rg BT /F0 14 Tf 315.56 499 Td (=   83.01 N/m\262) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 523.17 499 Td (\(4\)) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 442 Td (A lower bound on chord) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 415 Td (For a 10 m/s stall target, the minimum area follows from the lift equation. Use air density 1.225) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 398 Td (kg/m\263 and a provisional maximum lift coefficient of 1.45. The required area grows if the printed) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 381 Td (surface reduces the attainable lift.) Tj ET
+.09 .12 .15 rg BT /F2 14 Tf 102.53 335 Td (Minimum area  =) Tj ET
+.09 .12 .15 rg BT /F2 13 Tf 242.38 343 Td (2 \327 21.582) Tj ET
+.09 .12 .15 RG 0.65 w 210.25 338 m 329.75 338 l S
+.09 .12 .15 rg BT /F2 13 Tf 221.25 324 Td (1.225 \327 10\262 \327 1.45) Tj ET
+.09 .12 .15 rg BT /F0 14 Tf 339.75 335 Td (=   0.2430 m\262) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 523.17 335 Td (\(5\)) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 289 Td (Since S = AR \327 c\262, the minimum chord at AR 6.5 is the square root of 0.2430 / 6.5, about 193.4) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 272 Td (mm. At AR 6.3 it rises to 196.4 mm. A 195 mm chord therefore works only over part of the) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 255 Td (preferred range.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 205 Td (Reference area in the HORNETS comparison) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 177 Td (A full rectangle measuring 1,082 by 142 mm has an area of 0.153644 m\262 and an aspect ratio of) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 160 Td (7.62. The reported 0.142 m\262 gives 8.24. The difference could reflect a different area convention or) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 143 Td (a transcription error. Check the drawing before using these values for drag comparisons.) Tj ET
+.09 .12 .15 rg BT /F0 11 Tf 59 90 Td (This study uses the full projected planform, including the centre section, for every new wing.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 15 0 R /F3 16 0 R /F4 17 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 6687 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 373.36 802 Td (WING DESIGN     /     RESEARCH NOTE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 503.22 38 Td (3    /    5) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (2   Wing selection) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 713 Td (All nine options carry 2.2 kg. Holding maximum CL at 1.45 isolates the effect of wing area.) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 696 Td (Option H has the lowest predicted stall speed within the preferred range. Option I extends the span) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 679 Td (by 100 mm and takes the aspect ratio to the wider limit of 7.) Tj ET
+.01 .32 .35 rg BT /F1 10 Tf 59 636 Td (Table 2.) Tj ET
+.29 .34 .38 rg BT /F2 10.5 Tf 112 636 Td (Rectangular wings. Loading is mass per unit area. Speeds are rounded after calculation.) Tj ET
+.09 .12 .15 RG 0.8 w 59 618 m 536 618 l S
+.09 .12 .15 rg BT /F1 10.5 Tf 65 603 Td (Case) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 120.93 603 Td (Span \(mm\)) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 188.44 603 Td (Chord \(mm\)) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 276.76 603 Td (AR) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 323.61 603 Td (Area \(m\262\)) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 421.95 603 Td (kg/m\262) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 482.97 603 Td (Stall \(m/s\)) Tj ET
+.7 .75 .75 RG 0.5 w 59 597 m 536 597 l S
+.09 .12 .15 rg BT /F0 11.2 Tf 65 580 Td (A) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 147.6 580 Td (1134) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 226.2 580 Td (180) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 278 580 Td (6.3) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 338.2 580 Td (0.2041) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 424.8 580 Td (10.78) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 503.8 580 Td (10.91) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 557 Td (B) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 147.6 557 Td (1170) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 226.2 557 Td (180) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 278 557 Td (6.5) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 338.2 557 Td (0.2106) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 424.8 557 Td (10.45) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 503.8 557 Td (10.74) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 534 Td (C) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 147.6 534 Td (1197) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 226.2 534 Td (190) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 278 534 Td (6.3) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 338.2 534 Td (0.2274) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 430.4 534 Td (9.67) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 503.8 534 Td (10.34) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 511 Td (D) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 147.6 511 Td (1235) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 226.2 511 Td (190) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 278 511 Td (6.5) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 338.2 511 Td (0.2346) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 430.4 511 Td (9.38) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 503.8 511 Td (10.18) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 488 Td (E) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 147.6 488 Td (1248) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 226.2 488 Td (195) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 278 488 Td (6.4) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 338.2 488 Td (0.2434) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 430.4 488 Td (9.04) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 488 Td (9.99) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 465 Td (F) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 147.6 465 Td (1260) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 226.2 465 Td (200) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 278 465 Td (6.3) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 338.2 465 Td (0.2520) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 430.4 465 Td (8.73) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 465 Td (9.82) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 442 Td (G) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 147.6 442 Td (1280) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 226.2 442 Td (200) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 278 442 Td (6.4) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 338.2 442 Td (0.2560) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 430.4 442 Td (8.59) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 442 Td (9.74) Tj ET
+.91 .96 .96 rg 59 410 477 23 re f
+.01 .32 .35 rg BT /F1 11.2 Tf 65 419 Td (H) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 146.59 419 Td (1300) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 225.44 419 Td (200) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 277.37 419 Td (6.5) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 336.81 419 Td (0.2600) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 429.52 419 Td (8.46) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 508.52 419 Td (9.67) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 65 396 Td (I) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 147.6 396 Td (1400) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 226.2 396 Td (200) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 278 396 Td (7.0) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 338.2 396 Td (0.2800) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 430.4 396 Td (7.86) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 396 Td (9.32) Tj ET
+.09 .12 .15 RG 0.7 w 59 388 m 536 388 l S
+.09 .12 .15 rg BT /F1 16 Tf 59 343 Td (What changes if the wing is tapered?) Tj ET
+q .01 .32 .35 RG .91 .96 .96 rg .9 w 1 0 0 1 198 295 cm -133.9 20.599999999999998 m 0 20.599999999999998 l 133.9 20.599999999999998 l 133.9 -20.599999999999998 l 0 -20.599999999999998 l -133.9 -20.599999999999998 l h B Q
+.09 .12 .15 rg BT /F1 12 Tf 356 302 Td (H    Rectangle) Tj ET
+.09 .12 .15 rg BT /F0 11 Tf 356 285 Td (200 / 200 mm      0.2600 m\262) Tj ET
+q .01 .32 .35 RG .91 .96 .96 rg .9 w 1 0 0 1 198 234 cm -130.55249999999998 19.57 m 0 20.599999999999998 l 130.55249999999998 19.57 l 130.55249999999998 -19.57 l 0 -20.599999999999998 l -130.55249999999998 -19.57 l h B Q
+.09 .12 .15 rg BT /F1 12 Tf 356 241 Td (J    Mild taper) Tj ET
+.09 .12 .15 rg BT /F0 11 Tf 356 224 Td (200 / 190 mm      0.2472 m\262) Tj ET
+q .01 .32 .35 RG .91 .96 .96 rg .9 w 1 0 0 1 198 173 cm -133.9 16.48 m 0 24.72 l 133.9 16.48 l 133.9 -16.48 l 0 -24.72 l -133.9 -16.48 l h B Q
+.09 .12 .15 rg BT /F1 12 Tf 356 180 Td (K    Equal-area taper) Tj ET
+.09 .12 .15 rg BT /F0 11 Tf 356 163 Td (240 / 160 mm      0.2600 m\262) Tj ET
+.01 .32 .35 rg BT /F1 10 Tf 59 130 Td (Figure 2.) Tj ET
+.29 .34 .38 rg BT /F2 10.5 Tf 112 130 Td (Root and tip chords at a common drawing scale. Case J spans 1,267.5 mm.) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 103 Td (Case J meets the local chord limits but loses about 5% of the area. Case K preserves area and violates) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 86.5 Td (both local limits. Retain H unless testing shows a compensating benefit from taper.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 15 0 R /F3 16 0 R /F4 17 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 13669 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 373.36 802 Td (WING DESIGN     /     RESEARCH NOTE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 503.22 38 Td (4    /    5) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (3   Lift and hand launch) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 713 Td (At steady level flight, total lift balances weight. For the proposed 0.260 m\262 wing, the required lift) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 696 Td (coefficient depends on true airspeed V in metres per second.) Tj ET
+.09 .12 .15 rg BT /F2 14 Tf 111.2 648 Td (Required CL  =) Tj ET
+.09 .12 .15 rg BT /F2 13 Tf 242.38 656 Td (2 \327 21.582) Tj ET
+.09 .12 .15 RG 0.65 w 208.80700000000002 651 m 331.193 651 l S
+.09 .12 .15 rg BT /F2 13 Tf 219.81 637 Td (1.225 \327 0.260 \327 V\262) Tj ET
+.09 .12 .15 rg BT /F0 14 Tf 341.19 648 Td (=   135.52 / V\262) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 523.17 648 Td (\(6\)) Tj ET
+.7 .75 .75 RG 0.5 w 96 381 m 516 381 l S
+.29 .34 .38 rg BT /F0 10 Tf 71.5 377 Td (0.0) Tj ET
+.7 .75 .75 RG 0.5 w 96 422 m 516 422 l S
+.29 .34 .38 rg BT /F0 10 Tf 71.5 418 Td (0.5) Tj ET
+.7 .75 .75 RG 0.5 w 96 463 m 516 463 l S
+.29 .34 .38 rg BT /F0 10 Tf 71.5 459 Td (1.0) Tj ET
+.7 .75 .75 RG 0.5 w 96 504 m 516 504 l S
+.29 .34 .38 rg BT /F0 10 Tf 71.5 500 Td (1.5) Tj ET
+.7 .75 .75 RG 0.5 w 96 545 m 516 545 l S
+.29 .34 .38 rg BT /F0 10 Tf 71.5 541 Td (2.0) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 93.5 363 Td (8) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 161 363 Td (10) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 231 363 Td (12) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 301 363 Td (14) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 371 363 Td (16) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 441 363 Td (18) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 511 363 Td (20) Tj ET
+.09 .12 .15 rg BT /F2 11 Tf 96 594 Td (Required lift coefficient) Tj ET
+.09 .12 .15 rg BT /F2 11 Tf 264.66 342 Td (Airspeed \(m/s\)) Tj ET
+[4 3] 0 d
+.29 .34 .38 RG 1 w 96 499.9 m 516 499.9 l S
+[] 0 d
+.29 .34 .38 rg BT /F2 11 Tf 348 508 Td (Assumed limit   1.45) Tj ET
+.01 .32 .35 RG 1.8 w 96 554.6385400313972 m 99.49999999999999 550.3776339278985 l S
+.01 .32 .35 RG 1.8 w 99.49999999999999 550.3776339278985 m 102.99999999999997 546.2716621357737 l S
+.01 .32 .35 RG 1.8 w 102.99999999999997 546.2716621357737 m 106.49999999999996 542.3132031065383 l S
+.01 .32 .35 RG 1.8 w 106.50000000000003 542.3132031065381 m 110.00000000000001 538.4952744048954 l S
+.01 .32 .35 RG 1.8 w 110.00000000000001 538.4952744048954 m 113.5 534.8113018963242 l S
+.01 .32 .35 RG 1.8 w 113.5 534.8113018963242 m 116.99999999999999 531.2550914279261 l S
+.01 .32 .35 RG 1.8 w 116.99999999999999 531.2550914279261 m 120.49999999999997 527.8208027745993 l S
+.01 .32 .35 RG 1.8 w 120.49999999999997 527.8208027745993 m 123.99999999999997 524.5029256457829 l S
+.01 .32 .35 RG 1.8 w 124.00000000000003 524.5029256457827 m 127.50000000000001 521.2962575686078 l S
+.01 .32 .35 RG 1.8 w 127.50000000000001 521.2962575686078 m 131 518.1958834815978 l S
+.01 .32 .35 RG 1.8 w 131 518.1958834815978 m 134.5 515.1971568893783 l S
+.01 .32 .35 RG 1.8 w 134.5 515.1971568893783 m 137.99999999999997 512.2956824434006 l S
+.01 .32 .35 RG 1.8 w 137.99999999999997 512.2956824434006 m 141.49999999999997 509.4872998266785 l S
+.01 .32 .35 RG 1.8 w 141.50000000000003 509.48729982667845 m 145 506.76806883215727 l S
+.01 .32 .35 RG 1.8 w 145 506.76806883215727 m 148.5 504.1342555347304 l S
+.01 .32 .35 RG 1.8 w 148.5 504.1342555347304 m 152 501.582319466248 l S
+.01 .32 .35 RG 1.8 w 152 501.582319466248 m 155.49999999999997 499.10890171122776 l S
+.01 .32 .35 RG 1.8 w 155.49999999999997 499.10890171122776 m 158.99999999999997 496.7108138484946 l S
+.01 .32 .35 RG 1.8 w 159.00000000000003 496.7108138484946 m 162.5 494.385027670742 l S
+.01 .32 .35 RG 1.8 w 162.5 494.385027670742 m 166 492.1286656200942 l S
+.01 .32 .35 RG 1.8 w 166 492.1286656200942 m 169.5 489.93899188324104 l S
+.01 .32 .35 RG 1.8 w 169.5 489.93899188324104 m 172.99999999999997 487.8134040946695 l S
+.01 .32 .35 RG 1.8 w 172.99999999999997 487.8134040946695 m 176.49999999999994 485.74942560099373 l S
+.01 .32 .35 RG 1.8 w 176.50000000000003 485.7494256009937 m 180 483.74469824343026 l S
+.01 .32 .35 RG 1.8 w 180 483.74469824343026 m 183.5 481.79697561913304 l S
+.01 .32 .35 RG 1.8 w 183.5 481.79697561913304 m 187 479.9041167854167 l S
+.01 .32 .35 RG 1.8 w 187 479.9041167854167 m 190.49999999999997 478.06408037391407 l S
+.01 .32 .35 RG 1.8 w 190.49999999999997 478.06408037391407 m 193.99999999999994 476.2749190844429 l S
+.01 .32 .35 RG 1.8 w 194.00000000000003 476.2749190844429 m 197.5 474.5347745308427 l S
+.01 .32 .35 RG 1.8 w 197.5 474.5347745308427 m 201 472.84187241330096 l S
+.01 .32 .35 RG 1.8 w 201 472.84187241330096 m 204.5 471.1945179937458 l S
+.01 .32 .35 RG 1.8 w 204.5 471.1945179937458 m 207.99999999999997 469.59109185275366 l S
+.01 .32 .35 RG 1.8 w 207.99999999999997 469.59109185275366 m 211.49999999999994 468.03004590813237 l S
+.01 .32 .35 RG 1.8 w 211.50000000000003 468.03004590813237 m 215 466.5098996768961 l S
+.01 .32 .35 RG 1.8 w 215 466.5098996768961 m 218.5 465.02923676377634 l S
+.01 .32 .35 RG 1.8 w 218.5 465.02923676377634 m 222 463.5867015607121 l S
+.01 .32 .35 RG 1.8 w 222 463.5867015607121 m 225.49999999999997 462.18099614295727 l S
+.01 .32 .35 RG 1.8 w 225.49999999999997 462.18099614295727 m 228.99999999999997 460.81087734853077 l S
+.01 .32 .35 RG 1.8 w 229.00000000000003 460.8108773485307 m 232.5 459.4751540287368 l S
+.01 .32 .35 RG 1.8 w 232.5 459.4751540287368 m 236 458.17268445839875 l S
+.01 .32 .35 RG 1.8 w 236 458.17268445839875 m 239.5 456.9023738952901 l S
+.01 .32 .35 RG 1.8 w 239.5 456.9023738952901 m 242.99999999999997 455.66317227902056 l S
+.01 .32 .35 RG 1.8 w 242.99999999999997 455.66317227902056 m 246.49999999999997 454.45407206034383 l S
+.01 .32 .35 RG 1.8 w 246.50000000000003 454.45407206034383 m 250 453.27410615250665 l S
+.01 .32 .35 RG 1.8 w 250 453.27410615250665 m 253.5 452.1223459968603 l S
+.01 .32 .35 RG 1.8 w 253.5 452.1223459968603 m 257 450.99789973550907 l S
+.01 .32 .35 RG 1.8 w 257 450.99789973550907 m 260.5 449.89991048427936 l S
+.01 .32 .35 RG 1.8 w 260.5 449.89991048427936 m 264 448.8275546997645 l S
+.01 .32 .35 RG 1.8 w 264 448.8275546997645 m 267.5 447.78004063463385 l S
+.01 .32 .35 RG 1.8 w 267.5 447.78004063463385 m 271 446.7566068757954 l S
+.01 .32 .35 RG 1.8 w 271 446.7566068757954 m 274.5 445.7565209603719 l S
+.01 .32 .35 RG 1.8 w 274.5 445.7565209603719 m 278 444.7790780647924 l S
+.01 .32 .35 RG 1.8 w 278 444.7790780647924 m 281.5 443.82359976261756 l S
+.01 .32 .35 RG 1.8 w 281.5 443.82359976261756 m 285 442.8894328470117 l S
+.01 .32 .35 RG 1.8 w 285 442.8894328470117 m 288.5 441.97594821404346 l S
+.01 .32 .35 RG 1.8 w 288.5 441.97594821404346 m 292 441.0825398032516 l S
+.01 .32 .35 RG 1.8 w 292 441.0825398032516 m 295.5 440.20862359214357 l S
+.01 .32 .35 RG 1.8 w 295.5 440.20862359214357 m 299 439.35363664151134 l S
+.01 .32 .35 RG 1.8 w 299 439.35363664151134 m 302.5 438.51703618865184 l S
+.01 .32 .35 RG 1.8 w 302.5 438.51703618865184 m 306 437.69829878576235 l S
+.01 .32 .35 RG 1.8 w 306 437.69829878576235 m 309.5 436.8969194809588 l S
+.01 .32 .35 RG 1.8 w 309.5 436.8969194809588 m 313 436.112411039523 l S
+.01 .32 .35 RG 1.8 w 313 436.112411039523 m 316.5 435.3443032031367 l S
+.01 .32 .35 RG 1.8 w 316.5 435.3443032031367 m 320 434.5921419849991 l S
+.01 .32 .35 RG 1.8 w 320 434.5921419849991 m 323.5 433.8554889988557 l S
+.01 .32 .35 RG 1.8 w 323.5 433.8554889988557 m 327 433.13392082008545 l S
+.01 .32 .35 RG 1.8 w 327 433.13392082008545 m 330.5 432.4270283771087 l S
+.01 .32 .35 RG 1.8 w 330.5 432.4270283771087 m 334 431.73441637148204 l S
+.01 .32 .35 RG 1.8 w 334 431.734416371482 m 337.5 431.0557027251449 l S
+.01 .32 .35 RG 1.8 w 337.5 431.0557027251449 m 341 430.3905180533752 l S
+.01 .32 .35 RG 1.8 w 341 430.3905180533752 m 344.5 429.73850516209563 l S
+.01 .32 .35 RG 1.8 w 344.5 429.73850516209563 m 348 429.0993185682541 l S
+.01 .32 .35 RG 1.8 w 348 429.0993185682541 m 351.5 428.4726240420754 l S
+.01 .32 .35 RG 1.8 w 351.5 428.4726240420753 m 355 427.8580981700515 l S
+.01 .32 .35 RG 1.8 w 355 427.8580981700515 m 358.5 427.2554279376042 l S
+.01 .32 .35 RG 1.8 w 358.5 427.2554279376042 m 362 426.66431033041346 l S
+.01 .32 .35 RG 1.8 w 362 426.66431033041346 m 365.5 426.08445195346434 l S
+.01 .32 .35 RG 1.8 w 365.5 426.08445195346434 m 368.99999999999994 425.51556866691806 l S
+.01 .32 .35 RG 1.8 w 369 425.51556866691806 m 372.5 424.95738523796297 l S
+.01 .32 .35 RG 1.8 w 372.5 424.95738523796297 m 376 424.4096350078493 l S
+.01 .32 .35 RG 1.8 w 376 424.4096350078493 m 379.50000000000006 423.8720595733553 l S
+.01 .32 .35 RG 1.8 w 379.50000000000006 423.8720595733553 m 383.0000000000001 423.3444084819746 l S
+.01 .32 .35 RG 1.8 w 383 423.3444084819746 m 386.5 422.82643894015365 l S
+.01 .32 .35 RG 1.8 w 386.5 422.82643894015365 m 390.00000000000006 422.3179155339434 l S
+.01 .32 .35 RG 1.8 w 389.99999999999994 422.3179155339434 m 393.5 421.81860996146713 l S
+.01 .32 .35 RG 1.8 w 393.5 421.81860996146713 m 397.00000000000006 421.32830077663453 l S
+.01 .32 .35 RG 1.8 w 397.00000000000006 421.32830077663453 m 400.5000000000001 420.846773143567 l S
+.01 .32 .35 RG 1.8 w 400.5 420.8467731435671 m 404 420.37381860122383 l S
+.01 .32 .35 RG 1.8 w 404 420.37381860122383 m 407.50000000000006 419.9092348377487 l S
+.01 .32 .35 RG 1.8 w 407.49999999999994 419.9092348377487 m 411 419.452825474081 l S
+.01 .32 .35 RG 1.8 w 411 419.452825474081 m 414.50000000000006 419.00439985639827 l S
+.01 .32 .35 RG 1.8 w 414.50000000000006 419.00439985639827 m 418.0000000000001 418.56377285698153 l S
+.01 .32 .35 RG 1.8 w 418 418.56377285698153 m 421.5 418.13076468311476 l S
+.01 .32 .35 RG 1.8 w 421.5 418.13076468311476 m 425.00000000000006 417.70520069364983 l S
+.01 .32 .35 RG 1.8 w 424.99999999999994 417.70520069364983 m 428.5 417.2869112228879 l S
+.01 .32 .35 RG 1.8 w 428.5 417.2869112228879 m 432.00000000000006 416.8757314114457 l S
+.01 .32 .35 RG 1.8 w 432.00000000000006 416.8757314114457 m 435.5000000000001 416.4715010437914 l S
+.01 .32 .35 RG 1.8 w 435.5 416.4715010437914 m 439 416.0740643921519 l S
+.01 .32 .35 RG 1.8 w 439 416.0740643921519 m 442.50000000000006 415.68327006650674 l S
+.01 .32 .35 RG 1.8 w 442.49999999999994 415.68327006650674 m 446 415.29897087039944 l S
+.01 .32 .35 RG 1.8 w 446 415.29897087039944 m 449.50000000000006 414.9210236623101 l S
+.01 .32 .35 RG 1.8 w 449.50000000000006 414.9210236623101 m 453.0000000000001 414.54928922234456 l S
+.01 .32 .35 RG 1.8 w 453 414.54928922234456 m 456.5 414.18363212400914 l S
+.01 .32 .35 RG 1.8 w 456.5 414.18363212400914 m 460.00000000000006 413.8239206108501 l S
+.01 .32 .35 RG 1.8 w 459.99999999999994 413.8239206108501 m 463.5 413.4700264777485 l S
+.01 .32 .35 RG 1.8 w 463.5 413.4700264777485 m 467.00000000000006 413.1218249566696 l S
+.01 .32 .35 RG 1.8 w 467.00000000000006 413.1218249566696 m 470.5000000000001 412.7791946066785 l S
+.01 .32 .35 RG 1.8 w 470.5 412.7791946066785 m 474 412.4420172080393 l S
+.01 .32 .35 RG 1.8 w 474 412.4420172080393 m 477.50000000000006 412.1101776602262 l S
+.01 .32 .35 RG 1.8 w 477.49999999999994 412.11017766022627 m 481 411.78356388368263 l S
+.01 .32 .35 RG 1.8 w 481 411.78356388368263 m 484.50000000000006 411.4620667251704 l S
+.01 .32 .35 RG 1.8 w 484.50000000000006 411.4620667251704 m 488.0000000000001 411.145579866562 l S
+.01 .32 .35 RG 1.8 w 488 411.145579866562 m 491.5 410.833999736931 l S
+.01 .32 .35 RG 1.8 w 491.5 410.833999736931 m 495.00000000000006 410.5272254278069 l S
+.01 .32 .35 RG 1.8 w 494.99999999999994 410.5272254278069 m 498.5 410.2251586114646 l S
+.01 .32 .35 RG 1.8 w 498.5 410.2251586114646 m 502.00000000000006 409.92770346212365 l S
+.01 .32 .35 RG 1.8 w 502.00000000000006 409.92770346212365 m 505.5000000000001 409.6347665799413 l S
+.01 .32 .35 RG 1.8 w 505.5 409.6347665799413 m 509 409.3462569176855 l S
+.01 .32 .35 RG 1.8 w 509 409.3462569176855 m 512.5 409.0620857099806 l S
+.01 .32 .35 RG 1.8 w 512.5 409.06208570998064 m 516 408.78216640502353 l S
+.01 .32 .35 rg 151.8686875292471 497.4 5 5 re f
+.01 .32 .35 rg BT /F1 11 Tf 163.37 508.9 Td (Stall   9.67) Tj ET
+.01 .32 .35 rg 338.5 427.8905180533752 5 5 re f
+.01 .32 .35 rg BT /F1 11 Tf 350 439.3905180533752 Td (Cruise   15.0) Tj ET
+.01 .32 .35 rg BT /F1 10 Tf 59 317 Td (Figure 3.) Tj ET
+.29 .34 .38 rg BT /F2 10.5 Tf 112 317 Td (The intersection with the assumed lift limit gives the predicted one-g stall speed.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 273 Td (How much launch margin is available?) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 244 Td (At 10 m/s the aircraft needs CL = 1.355, close to the assumed limit. A screening speed of 1.2) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 227 Td (times stall gives 11.60 m/s. At this speed, steady level flight needs CL near 1.01. A release below) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 210 Td (this speed requires a separate assessment of the launch trajectory.) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 159 Td (Measure release airspeed, wind and acceleration with a representative mass. Check pitch control) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 142 Td (and height loss during the transition to powered flight. A level-flight calculation alone cannot) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 125 Td (establish a safe release speed.) Tj ET
+.09 .12 .15 rg BT /F2 14 Tf 120.45 81 Td (Dynamic pressure at 15 m/s  =  0.5 \327 1.225 \327 15\262  =  137.81 Pa) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 523.17 81 Td (\(7\)) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R /F2 15 0 R /F3 16 0 R /F4 17 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 4699 >>
+stream
+.01 .32 .35 rg BT /F3 8.5 Tf 59 802 Td (SAEISS   /   DDC  2026-27      +      MICRO CLASS) Tj ET
+.29 .34 .38 rg BT /F3 8.5 Tf 373.36 802 Td (WING DESIGN     /     RESEARCH NOTE) Tj ET
+.01 .32 .35 RG 0.9 w 59 791 m 536 791 l S
+.7 .75 .75 RG 0.5 w 59 55 m 536 55 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 38 Td (Preliminary sizing    /    2.2 kg loaded aircraft) Tj ET
+.29 .34 .38 rg BT /F0 10 Tf 503.22 38 Td (5    /    5) Tj ET
+.09 .12 .15 rg BT /F1 24 Tf 59 748 Td (4   What to verify before printing) Tj ET
+.01 .32 .35 rg BT /F1 10 Tf 59 704 Td (Table 3.) Tj ET
+.29 .34 .38 rg BT /F2 10.5 Tf 112 704 Td (Stall speed in m/s for the 1,300 mm wing. Each column assumes a different maximum CL.) Tj ET
+.09 .12 .15 RG 0.8 w 59 687 m 536 687 l S
+.09 .12 .15 rg BT /F1 10.5 Tf 66 672 Td (Loaded mass) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 226.8 672 Td (1.20) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 318.8 672 Td (1.30) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 413.8 672 Td (1.45) Tj ET
+.09 .12 .15 rg BT /F1 10.5 Tf 509.8 672 Td (1.60) Tj ET
+.7 .75 .75 RG 0.5 w 59 666 m 536 666 l S
+.09 .12 .15 rg BT /F0 11.2 Tf 66 650 Td (1.80 kg) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 226.4 650 Td (9.61) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 318.4 650 Td (9.24) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 413.4 650 Td (8.74) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 650 Td (8.32) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 66 628 Td (2.00 kg) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 220.8 628 Td (10.13) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 318.4 628 Td (9.74) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 413.4 628 Td (9.22) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 628 Td (8.78) Tj ET
+.91 .96 .96 rg 59 598 477 22 re f
+.01 .32 .35 rg BT /F1 11.2 Tf 66 606 Td (2.20 kg) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 219.67 606 Td (10.63) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 311.67 606 Td (10.21) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 412.52 606 Td (9.67) Tj ET
+.01 .32 .35 rg BT /F1 11.2 Tf 508.52 606 Td (9.20) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 66 584 Td (2.35 kg) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 220.8 584 Td (10.98) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 312.8 584 Td (10.55) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 413.4 584 Td (9.99) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 584 Td (9.51) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 66 562 Td (2.50 kg) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 220.8 562 Td (11.33) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 312.8 562 Td (10.88) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 407.8 562 Td (10.31) Tj ET
+.09 .12 .15 rg BT /F0 11.2 Tf 509.4 562 Td (9.81) Tj ET
+.09 .12 .15 RG 0.7 w 59 554 m 536 554 l S
+.09 .12 .15 rg BT /F1 16 Tf 59 513 Td (Mass budget) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 486 Td (With maximum CL of 1.45, the 10 m/s stall target allows 2.354 kg loaded. That leaves about 154) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 469 Td (g above the 2.2 kg design mass. Weigh a printed panel, spar, joiner and fasteners before) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 452 Td (extrapolating to a full wing. Include the payload support in the mass budget.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 403 Td (Airfoil and surface finish) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 377 Td (Using dynamic viscosity of 0.0000181 Pa s, the 200 mm chord gives Reynolds numbers near) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 360 Td (131,000 at stall and 203,000 at cruise. Compare S1223, E423, NACA 4412 and NACA 4415 near) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 343 Td (both conditions. At cruise, compare drag and pitching moment at CL = 0.602.) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 296 Td (Screen for 24 to 30 mm external thickness at the root. Check internal clearance after allowing for) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 279 Td (the printed skin. Test roughness sensitivity and verify maximum lift on the complete wing. A fixed) Tj ET
+.09 .12 .15 rg BT /F0 12 Tf 59 262 Td (10% reduction from section lift is only a preliminary estimate.) Tj ET
+.09 .12 .15 rg BT /F1 16 Tf 59 214 Td (Spar and centre joint) Tj ET
+.09 .12 .15 rg BT /F2 14 Tf 154.27 178 Td (Root moment per side  =  n W b / 8  =  3.51 n  N m) Tj ET
+.29 .34 .38 rg BT /F0 11 Tf 523.17 178 Td (\(8\)) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 146 Td (A uniform span load gives 10.52 N m per side at a load factor n of 3. Check bending, joint strength) Tj ET
+.09 .12 .15 rg BT /F0 11.5 Tf 59 129.5 Td (and deflection with representative printed coupons and a static load test.) Tj ET
+.7 .75 .75 RG 0.5 w 59 103 m 536 103 l S
+.29 .34 .38 rg BT /F2 10 Tf 59 85 Td (Basis: team constraints and HORNETS figures supplied for comparison. The competition rulebook) Tj ET
+.29 .34 .38 rg BT /F2 10 Tf 59 71 Td (and original reference area were not independently verified. No flight or simulation results are claimed.) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic >>
+endobj
+16 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+17 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Symbol >>
+endobj
+xref
+0 18
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000141 00000 n 
+0000000240 00000 n 
+0000000338 00000 n 
+0000000507 00000 n 
+0000005575 00000 n 
+0000005744 00000 n 
+0000009483 00000 n 
+0000009653 00000 n 
+0000016392 00000 n 
+0000016563 00000 n 
+0000030285 00000 n 
+0000030456 00000 n 
+0000035207 00000 n 
+0000035281 00000 n 
+0000035352 00000 n 
+trailer
+<< /Size 18 /Root 1 0 R >>
+startxref
+35420
+%%EOF
